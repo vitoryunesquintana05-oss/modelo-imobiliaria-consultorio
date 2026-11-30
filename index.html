@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Modelo Imobiliária — Consultório</title>
+<title>Morada Viva Imóveis — Jundiaí</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Modelo de site de 4 páginas para imobiliária: busca de imóveis com filtros, página da empresa, vitrine de imóveis e contato pelo WhatsApp.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -81,6 +81,10 @@ p{margin:0}
 .hero__art{position:relative;aspect-ratio:4/3.4;max-width:100%;border-radius:18px;overflow:hidden;background:var(--surface)}
 .hero__art svg{width:100%;height:100%;display:block}
 .hero__art .art-in{width:100%;height:115%;will-change:transform}
+.foto{width:100%;height:100%;object-fit:cover;display:block}
+.sheet__art .foto{min-height:260px}
+.sheet__thumbs{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:6px}
+.sheet__thumbs img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:8px}
 .sign-tag{position:absolute;top:22px;right:22px;background:var(--sign);color:var(--sign-ink);font-family:var(--display);font-stretch:125%;font-weight:900;font-size:1rem;padding:10px 14px 8px;border-radius:4px;transform-origin:50% -18px;box-shadow:0 8px 18px -8px rgba(0,0,0,.4)}
 .sign-tag::before{content:"";position:absolute;left:50%;top:-18px;width:1.5px;height:18px;background:var(--sign-ink);opacity:.6}
 .sign-tag small{display:block;font-family:var(--body);font-stretch:100%;font-weight:600;font-size:.7rem}
@@ -120,8 +124,8 @@ p{margin:0}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;text-align:left;font:inherit;color:inherit;padding:0;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
 .card:hover{transform:translateY(-4px);box-shadow:0 24px 40px -28px rgba(16,48,43,.55)}
 .card__art{position:relative;aspect-ratio:4/3;overflow:hidden}
-.card__art svg{width:100%;height:100%;display:block;transition:transform .8s var(--ease)}
-.card:hover .card__art svg{transform:scale(1.05)}
+.card__art img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s var(--ease)}
+.card:hover .card__art img{transform:scale(1.05)}
 .card .sign-tag{top:16px;right:16px;font-size:.82rem;padding:7px 10px 6px}
 .card:hover .sign-tag{animation:swing 1s var(--ease)}
 @keyframes swing{0%{transform:rotate(0)}25%{transform:rotate(7deg)}55%{transform:rotate(-5deg)}80%{transform:rotate(2deg)}100%{transform:rotate(0)}}
@@ -219,13 +223,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
 .wa:hover{transform:scale(1.06)}.wa svg{width:28px;height:28px}
 .model-tag{position:fixed;left:calc(16px + env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:55;background:var(--ink);color:var(--bg);font-size:.75rem;padding:8px 12px;border-radius:999px;line-height:1.2}
 @media (prefers-reduced-motion:reduce){*{transition-duration:.01ms!important;animation:none!important}}
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.quotes blockquote{margin:0;padding:24px;border:1px solid var(--line);border-radius:12px;background:var(--surface);display:grid;gap:14px;align-content:space-between}.quotes p{margin:0}.quotes cite{font-style:normal;font-size:.85rem;color:var(--muted)}@media (max-width:860px){.quotes{grid-template-columns:1fr}}
 </style>
 
-<div class="wipe" aria-hidden="true"><span>Sua Imobiliária</span></div>
+<div class="wipe" aria-hidden="true"><span>Morada Viva</span></div>
 
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="#inicio"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M3 11 12 4l9 7v9H3z"/></svg></i>Sua Imobiliária</a>
+    <a class="logo" href="#inicio"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M3 11 12 4l9 7v9H3z"/></svg></i>Morada Viva</a>
     <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Páginas">
       <a href="#inicio">Início</a>
@@ -245,10 +250,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
         <div class="hero__grid">
           <div>
             <h1 class="hero-title"><span class="ln">A casa certa</span><span class="ln">está a uma</span><span class="ln">visita daqui</span></h1>
-            <p class="hero__lede">Venda e locação de casas, apartamentos e salas em Sua Cidade. Corretores que conhecem cada bairro e acompanham você até a entrega das chaves.</p>
+            <p class="hero__lede">Venda e locação de casas, apartamentos e salas em Jundiaí e região. Corretores que conhecem cada bairro e acompanham você até a entrega das chaves.</p>
           </div>
           <div class="hero__art">
-            <div class="art-in" data-art="sobrado" data-pal="3"></div>
+            <div class="art-in"><img class="foto" src="img/destaque-inicio.webp" alt="Casa moderna com piscina e espreguiçadeiras, em destaque na vitrine" width="1400" height="788" fetchpriority="high"></div>
             <div class="sign-tag">VENDE-SE<small>CRECI 00000-J</small></div>
           </div>
         </div>
@@ -293,13 +298,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
 
   <!-- PÁGINA 2: SOBRE -->
   <div class="view" data-view="sobre">
-    <section class="page-head"><div class="wrap"><h1 class="hero-title">Gente da cidade, cuidando de imóveis da cidade</h1><p>Somos uma imobiliária familiar, com escritório no centro e corretores que moram nos bairros onde trabalham.</p></div></section>
+    <section class="page-head"><div class="wrap"><h1 class="hero-title">Gente da cidade, cuidando de imóveis da cidade</h1><p>Somos uma imobiliária familiar, com escritório no Anhangabaú e corretores que moram nos bairros onde trabalham.</p></div></section>
     <section class="sec" style="padding-top:0">
       <div class="wrap">
         <div class="about-grid">
-          <div class="art" data-art="casa" data-pal="1"></div>
+          <div class="art"><img class="foto" src="img/recepcao-imobiliaria.webp" alt="Recepção do escritório da Morada Viva, com balcão de mármore e plantas" width="1400" height="788" loading="lazy"></div>
           <div class="about-text">
-            <p>Começamos em 2009 com uma sala e duas placas. Hoje administramos mais de 300 contratos de locação e ajudamos centenas de famílias a comprar a casa própria.</p>
+            <p>A Morada Viva nasceu em 2009, quando os irmãos Ricardo e Paula Menezes abriram uma sala com duas placas na Rua do Rosário. Hoje administramos mais de 300 contratos de locação e ajudamos centenas de famílias a comprar a casa própria.</p>
             <p>Trabalhamos com poucos imóveis por corretor. Assim cada cliente tem atenção de verdade: retorno no mesmo dia, visitas acompanhadas e explicação clara de cada documento.</p>
             <p>Na locação, cuidamos de tudo: vistoria com fotos, cobrança, manutenção e renovação. O proprietário recebe o extrato todo mês.</p>
           </div>
@@ -315,9 +320,19 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
       <div class="wrap">
         <div class="sec__head"><h2 class="reveal-h">Nossa equipe</h2><p>Cada corretor tem registro ativo no CRECI.</p></div>
         <div class="team">
-          <div class="person"><i>AN</i><div><b>Nome do corretor</b><span>Vendas · CRECI 00000-F</span></div></div>
-          <div class="person"><i>BS</i><div><b>Nome da corretora</b><span>Locação · CRECI 00000-F</span></div></div>
-          <div class="person"><i>CL</i><div><b>Nome do gestor</b><span>Administração · CRECI 00000-F</span></div></div>
+          <div class="person"><i>RM</i><div><b>Ricardo Menezes</b><span>Vendas · CRECI 00000-F</span></div></div>
+          <div class="person"><i>PM</i><div><b>Paula Menezes</b><span>Locação · CRECI 00000-F</span></div></div>
+          <div class="person"><i>TA</i><div><b>Tiago Arruda</b><span>Administração · CRECI 00000-F</span></div></div>
+        </div>
+      </div>
+    </section>
+    <section class="sec" style="padding-top:0">
+      <div class="wrap">
+        <div class="sec__head"><h2 class="reveal-h">Quem já fechou negócio</h2><p>Depoimentos de clientes, publicados com autorização.</p></div>
+        <div class="quotes">
+          <blockquote><p>“O Ricardo mostrou só casas que cabiam no nosso orçamento. Em três visitas achamos a nossa.”</p><cite>Juliana e Marcos Prado · Vila Nova</cite></blockquote>
+          <blockquote><p>“Alugo meu apartamento com eles há seis anos. Recebo o extrato todo mês e nunca precisei correr atrás.”</p><cite>Sérgio Bastos · Centro</cite></blockquote>
+          <blockquote><p>“A Paula explicou cada cláusula do contrato. Primeira vez que aluguei sem dor de cabeça.”</p><cite>Larissa Fontes · Parque das Árvores</cite></blockquote>
         </div>
       </div>
     </section>
@@ -363,8 +378,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
           <dl class="info">
             <div><dt>WhatsApp</dt><dd>(00) 00000-0000</dd></div>
             <div><dt>Telefone</dt><dd>(00) 0000-0000</dd></div>
-            <div><dt>E-mail</dt><dd>contato@suaimobiliaria.com.br</dd></div>
-            <div><dt>Endereço</dt><dd>Av. Exemplo, 500, Centro, Sua Cidade</dd></div>
+            <div><dt>E-mail</dt><dd>contato@moradavivaimoveis.com.br</dd></div>
+            <div><dt>Endereço</dt><dd>Av. Jundiaí, 000, Anhangabaú, Jundiaí/SP</dd></div>
             <div><dt>Horário</dt><dd>Seg. a sex., 8h às 18h; sáb., 9h às 13h</dd></div>
           </dl>
           <div class="map" id="map"></div>
@@ -374,7 +389,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
   </div>
 </main>
 
-<footer><div class="wrap"><span>© Sua Imobiliária. CRECI 00000-J.</span><span>Valores sujeitos a alteração sem aviso prévio.</span></div></footer>
+<footer><div class="wrap"><span>© Morada Viva Imóveis. CRECI 00000-J.</span><span>Valores sujeitos a alteração sem aviso prévio.</span></div></footer>
 
 <div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sheet-t">
   <div class="sheet__panel">
@@ -457,19 +472,19 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
 
   /* ---------- Dados de exemplo ---------- */
   var IMOVEIS=[
-    {id:1,neg:'venda',tipo:'casa',art:'casa',pal:0,titulo:'Casa térrea com quintal',bairro:'Jardim das Flores',preco:685000,area:180,q:3,suite:1,vagas:2,cond:0,iptu:180,desc:'Casa térrea em rua tranquila, com quintal gramado, churrasqueira e edícula. Perto de escola e mercado.'},
-    {id:2,neg:'aluguel',tipo:'apto',art:'apto',pal:2,titulo:'Apartamento perto do metrô',bairro:'Centro',preco:2400,area:72,q:2,suite:1,vagas:1,cond:520,iptu:95,desc:'Andar alto, sol da manhã, varanda e portaria 24 horas. A cinco minutos a pé da estação.'},
-    {id:3,neg:'venda',tipo:'casa',art:'sobrado',pal:1,titulo:'Sobrado com quatro quartos',bairro:'Vila Nova',preco:920000,area:240,q:4,suite:2,vagas:3,cond:0,iptu:310,desc:'Sobrado reformado em 2023, cozinha integrada, escritório e área gourmet coberta.'},
-    {id:4,neg:'venda',tipo:'apto',art:'cobertura',pal:3,titulo:'Cobertura com terraço',bairro:'Alto da Serra',preco:1380000,area:210,q:3,suite:3,vagas:3,cond:1450,iptu:420,desc:'Terraço com piscina e vista aberta para a serra. Condomínio com academia e salão de festas.'},
-    {id:5,neg:'aluguel',tipo:'apto',art:'studio',pal:4,titulo:'Studio mobiliado',bairro:'Centro',preco:1650,area:38,q:1,suite:0,vagas:0,cond:380,iptu:60,desc:'Studio pronto para morar, com móveis planejados, lavanderia no prédio e bicicletário.'},
-    {id:6,neg:'venda',tipo:'apto',art:'apto',pal:0,titulo:'Apartamento de três quartos',bairro:'Parque das Árvores',preco:465000,area:86,q:3,suite:1,vagas:2,cond:610,iptu:110,desc:'Planta bem distribuída, ao lado do parque. Aceita financiamento bancário.'},
-    {id:7,neg:'aluguel',tipo:'casa',art:'sobrado',pal:4,titulo:'Casa em condomínio fechado',bairro:'Reserva do Lago',preco:6800,area:300,q:4,suite:4,vagas:4,cond:890,iptu:350,desc:'Casa ampla com piscina, jardim e segurança 24 horas. Condomínio com lago e trilhas.'},
-    {id:8,neg:'aluguel',tipo:'comercial',art:'comercial',pal:2,titulo:'Sala comercial com recepção',bairro:'Centro Empresarial',preco:3200,area:55,q:0,suite:0,vagas:2,cond:740,iptu:140,desc:'Sala pronta, com recepção, copa e banheiro privativo. Prédio com auditório e estacionamento.'}
+    {id:1,foto:'img/casa-terrea.webp',alt:'Fachada de casa térrea com jardim e árvores',neg:'venda',tipo:'casa',art:'casa',pal:0,titulo:'Casa térrea com quintal',bairro:'Jardim das Flores',preco:685000,area:180,q:3,suite:1,vagas:2,cond:0,iptu:180,desc:'Casa térrea em rua tranquila, com quintal gramado, churrasqueira e edícula. Perto de escola e mercado.'},
+    {id:2,foto:'img/apartamento-metro.webp',alt:'Prédio de apartamentos com varandas',neg:'aluguel',tipo:'apto',art:'apto',pal:2,titulo:'Apartamento perto do metrô',bairro:'Centro',preco:2400,area:72,q:2,suite:1,vagas:1,cond:520,iptu:95,desc:'Andar alto, sol da manhã, varanda e portaria 24 horas. A cinco minutos a pé da estação.'},
+    {id:3,foto:'img/sobrado.webp',alt:'Sobrados com garagem e árvores na rua',neg:'venda',tipo:'casa',art:'sobrado',pal:1,titulo:'Sobrado com quatro quartos',bairro:'Vila Nova',preco:920000,area:240,q:4,suite:2,vagas:3,cond:0,iptu:310,desc:'Sobrado reformado em 2023, cozinha integrada, escritório e área gourmet coberta.'},
+    {id:4,foto:'img/cobertura-terraco.webp',alt:'Terraço da cobertura com mesa e vista para a cidade',neg:'venda',tipo:'apto',art:'cobertura',pal:3,titulo:'Cobertura com terraço',bairro:'Alto da Serra',preco:1380000,area:210,q:3,suite:3,vagas:3,cond:1450,iptu:420,desc:'Terraço com piscina e vista aberta para a serra. Condomínio com academia e salão de festas.'},
+    {id:5,foto:'img/studio-mobiliado.webp',alt:'Studio mobiliado com sofá e cozinha integrada',neg:'aluguel',tipo:'apto',art:'studio',pal:4,titulo:'Studio mobiliado',bairro:'Centro',preco:1650,area:38,q:1,suite:0,vagas:0,cond:380,iptu:60,desc:'Studio pronto para morar, com móveis planejados, lavanderia no prédio e bicicletário.'},
+    {id:6,foto:'img/apartamento-tres-quartos.webp',alt:'Fachada branca do prédio do apartamento',neg:'venda',tipo:'apto',art:'apto',pal:0,titulo:'Apartamento de três quartos',bairro:'Parque das Árvores',preco:465000,area:86,q:3,suite:1,vagas:2,cond:610,iptu:110,desc:'Planta bem distribuída, ao lado do parque. Aceita financiamento bancário.'},
+    {id:7,foto:'img/casa-condominio.webp',alt:'Casa em condomínio com piscina e jardim',neg:'aluguel',tipo:'casa',art:'sobrado',pal:4,titulo:'Casa em condomínio fechado',bairro:'Reserva do Lago',preco:6800,area:300,q:4,suite:4,vagas:4,cond:890,iptu:350,desc:'Casa ampla com piscina, jardim e segurança 24 horas. Condomínio com lago e trilhas.'},
+    {id:8,foto:'img/sala-comercial.webp',alt:'Sala comercial com divisórias de vidro e plantas',neg:'aluguel',tipo:'comercial',art:'comercial',pal:2,titulo:'Sala comercial com recepção',bairro:'Centro Empresarial',preco:3200,area:55,q:0,suite:0,vagas:2,cond:740,iptu:140,desc:'Sala pronta, com recepção, copa e banheiro privativo. Prédio com auditório e estacionamento.'}
   ];
   var brl=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
   function price(i){return brl.format(i.preco)+(i.neg==='aluguel'?' <small>/mês</small>':'')}
   function specs(i){var a=['<span><b>'+i.area+'</b> m²</span>'];if(i.q)a.push('<span><b>'+i.q+'</b> '+(i.q>1?'quartos':'quarto')+'</span>');if(i.vagas)a.push('<span><b>'+i.vagas+'</b> '+(i.vagas>1?'vagas':'vaga')+'</span>');if(i.cond)a.push('<span>Cond. <b>'+brl.format(i.cond)+'</b></span>');return a.join('')}
-  function card(i){return '<button class="card" data-id="'+i.id+'" data-neg="'+i.neg+'" data-tipo="'+i.tipo+'" data-flip-id="c'+i.id+'"><div class="card__art">'+art(i.art,i.pal)+'<span class="sign-tag">'+(i.neg==='venda'?'VENDE-SE':'ALUGA-SE')+'</span></div><div class="card__body"><span class="card__price">'+price(i)+'</span><span class="card__title">'+i.titulo+'</span><span class="card__where">'+i.bairro+', Sua Cidade</span><div class="specs">'+specs(i)+'</div></div></button>'}
+  function card(i){return '<button class="card" data-id="'+i.id+'" data-neg="'+i.neg+'" data-tipo="'+i.tipo+'" data-flip-id="c'+i.id+'"><div class="card__art"><img src="'+i.foto+'" alt="'+i.alt+'" width="800" height="600" loading="lazy"><span class="sign-tag">'+(i.neg==='venda'?'VENDE-SE':'ALUGA-SE')+'</span></div><div class="card__body"><span class="card__price">'+price(i)+'</span><span class="card__title">'+i.titulo+'</span><span class="card__where">'+i.bairro+', Jundiaí</span><div class="specs">'+specs(i)+'</div></div></button>'}
 
   document.getElementById('rail').innerHTML=IMOVEIS.filter(function(i){return [4,3,1,7,2].indexOf(i.id)>-1}).map(card).join('');
   var grid=document.getElementById('grid');grid.innerHTML=IMOVEIS.map(card).join('');
@@ -501,9 +516,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
   var sheet=document.getElementById('sheet'),lastFocus=null;
   function openSheet(id){
     var i=IMOVEIS[id-1];lastFocus=document.activeElement;
-    document.getElementById('sheet-art').innerHTML=art(i.art,i.pal);
+    document.getElementById('sheet-art').innerHTML='<img class="foto" src="'+i.foto+'" alt="'+i.alt+'" width="800" height="600">'+(i.tipo==='comercial'?'':'<div class="sheet__thumbs"><img src="img/interior-sala.webp" alt="Sala de estar com luz natural e madeira" width="400" height="300" loading="lazy"><img src="img/interior-estar.webp" alt="Sala com sofá e janela ampla" width="400" height="300" loading="lazy"></div>');
     document.getElementById('sheet-t').textContent=i.titulo;
-    document.getElementById('sheet-where').textContent=i.bairro+', Sua Cidade · Código '+String(1000+i.id);
+    document.getElementById('sheet-where').textContent=i.bairro+', Jundiaí · Código '+String(1000+i.id);
     document.getElementById('sheet-price').innerHTML=price(i);
     document.getElementById('sheet-desc').textContent=i.desc;
     var d=[['Área útil',i.area+' m²'],['Quartos',i.q||'—'],['Suítes',i.suite||'—'],['Vagas',i.vagas||'—'],['Condomínio',i.cond?brl.format(i.cond):'Não tem'],['IPTU',brl.format(i.iptu)+'/mês']];
@@ -531,7 +546,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
   });
 
   /* ---------- Mapa ---------- */
-  document.getElementById('map').innerHTML='<svg viewBox="0 0 480 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="480" height="300" style="fill:var(--surface)"/><g style="fill:var(--bg)"><rect x="20" y="20" width="130" height="100" rx="8"/><rect x="180" y="20" width="120" height="100" rx="8"/><rect x="330" y="20" width="130" height="100" rx="8"/><rect x="20" y="150" width="130" height="130" rx="8"/><rect x="180" y="150" width="120" height="130" rx="8"/><rect x="330" y="150" width="130" height="130" rx="8"/></g><circle cx="395" cy="215" r="40" style="fill:var(--line)"/><g class="pin"><path d="M240 150c-14-17-21-28-21-38a21 21 0 1 1 42 0c0 10-7 21-21 38Z" style="fill:var(--sign);stroke:var(--sign-ink);stroke-width:2"/><circle cx="240" cy="112" r="7" style="fill:var(--sign-ink)"/></g></svg><a href="https://www.google.com/maps/search/?api=1&query=Av.+Exemplo+500" target="_blank" rel="noopener">Abrir no Google Maps</a>';
+  document.getElementById('map').innerHTML='<svg viewBox="0 0 480 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="480" height="300" style="fill:var(--surface)"/><g style="fill:var(--bg)"><rect x="20" y="20" width="130" height="100" rx="8"/><rect x="180" y="20" width="120" height="100" rx="8"/><rect x="330" y="20" width="130" height="100" rx="8"/><rect x="20" y="150" width="130" height="130" rx="8"/><rect x="180" y="150" width="120" height="130" rx="8"/><rect x="330" y="150" width="130" height="130" rx="8"/></g><circle cx="395" cy="215" r="40" style="fill:var(--line)"/><g class="pin"><path d="M240 150c-14-17-21-28-21-38a21 21 0 1 1 42 0c0 10-7 21-21 38Z" style="fill:var(--sign);stroke:var(--sign-ink);stroke-width:2"/><circle cx="240" cy="112" r="7" style="fill:var(--sign-ink)"/></g></svg><a href="https://www.google.com/maps/search/?api=1&query=Anhangaba%C3%BA+Jundia%C3%AD" target="_blank" rel="noopener">Abrir no Google Maps</a>';
 
   /* ---------- Menu no celular ---------- */
   var mb=document.querySelector('.menu-btn'),nav=document.getElementById('nav');
@@ -560,7 +575,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
       mm.add('(min-width: 821px)',function(){
         var rail=document.getElementById('rail');
         gsap.to(rail,{x:function(){return -(rail.scrollWidth-innerWidth+40)},ease:'none',scrollTrigger:{trigger:'.featured',start:'top top',end:function(){return '+='+(rail.scrollWidth-innerWidth+40)},pin:true,scrub:1,invalidateOnRefresh:true}});
-        gsap.utils.toArray('#rail .card').forEach(function(c,k){gsap.from(c.querySelector('.card__art svg'),{scale:1.25,ease:'none',scrollTrigger:{trigger:'.featured',start:'top top',end:'+=1400',scrub:true}})});
+        gsap.utils.toArray('#rail .card').forEach(function(c,k){gsap.from(c.querySelector('.card__art img'),{scale:1.25,ease:'none',scrollTrigger:{trigger:'.featured',start:'top top',end:'+=1400',scrub:true}})});
       });
       gsap.from('.steps li',{y:40,opacity:0,stagger:.12,duration:.9,ease:'power3.out',scrollTrigger:{trigger:'.steps',start:'top 80%',once:true}});
       gsap.from('.cta-band',{clipPath:'inset(0 50% 0 50% round 24px)',duration:1.3,ease:'expo.inOut',scrollTrigger:{trigger:'.cta-band',start:'top 85%',once:true}});
@@ -596,7 +611,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
     if(current)views[current].classList.remove('is-active');
     views[name].classList.add('is-active');current=name;
     document.querySelectorAll('.nav a').forEach(function(a){a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+name);if(a.hasAttribute('aria-current'))a.setAttribute('aria-current','page')});
-    document.title=titles[name]+' | Sua Imobiliária';
+    document.title=titles[name]+' | Morada Viva Imóveis';
     if(lenis){lenis.stop();lenis.scrollTo(0,{immediate:true,force:true});lenis.start()}scrollTo(0,0);
     nav.classList.remove('is-open');mb.setAttribute('aria-expanded','false');
     if(!sheet.hidden){sheet.hidden=true;if(lenis)lenis.start()}
